@@ -1,0 +1,68 @@
+:root {
+  /* Typography tokens */
+  --font-body: Calibri, Carlito, "Noto Sans Arabic", sans-serif;
+  --font-strong: Arial, "Liberation Sans", "Noto Sans Arabic", sans-serif;
+
+  /* Brand palette tokens */
+  --color-navy: #17365D;
+  --color-label: #BDD7EE;
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+
+  /* Smart Fit default layout variables (starting sizes from reference spec) */
+  --doc-title-size: 13.5pt;
+  --doc-table-heading-size: 9.5pt;
+  --doc-table-body-size: 9.5pt;
+  --doc-paragraph-size: 9.5pt;
+  --doc-signature-size: 9.5pt;
+  --doc-footer-size: 7.5pt;
+
+  /* Safe letterhead print bounds (derived from 1055x1491 composite letterhead) */
+  --doc-margin-top: 50mm;
+  --doc-margin-bottom: 29mm;
+  --doc-margin-x: 15mm;
+  --doc-para-gap: 7pt;
+  --doc-cell-py: 3.5pt;
+  --doc-cell-px: 6pt;
+  --doc-row-gap: 0pt;
+  --doc-sig-gap: 8pt;
+  --doc-col-label-width: 38%;
+  --doc-col-value-width: 62%;
+}
+
+.pa-layout-compact {
+  --doc-title-size: 12.5pt;
+  --doc-table-heading-size: 9pt;
+  --doc-table-body-size: 8.8pt;
+  --doc-paragraph-size: 8.8pt;
+  --doc-signature-size: 8.8pt;
+  --doc-margin-top: 49mm;
+  --doc-margin-bottom: 28mm;
+  --doc-margin-x: 12mm;
+  --doc-para-gap: 4.5pt;
+  --doc-cell-py: 2.2pt;
+  --doc-cell-px: 5pt;
+  --doc-sig-gap: 5pt;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+.pa-document-root {
+  font-family: var(--font-body);
+  color: var(--color-black);
+  background-color: var(--color-white);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  box-sizing: border-box;
+}
+
+.pa-document-root *,
+.pa-document-root *::before,
+.pa-document-root *::after {
+  box-sizing: border-box;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}

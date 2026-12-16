@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: phoenix-aura-quotation-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 5000
+      - key: MONGODB_URI
+        sync: false
+      - key: CORS_ORIGIN
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: STORAGE_PROVIDER
+        value: gridfs
+      - key: PDF_RENDER_CONCURRENCY
+        value: 1
+      - key: PDF_RENDER_TIMEOUT_MS
+        value: 20000

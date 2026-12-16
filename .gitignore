@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Logs & temporary files
+logs/
+*.log
+tmp/
+.DS_Store
+Thumbs.db
+
+# Coverage & test artifacts
+coverage/
+.nyc_output/
